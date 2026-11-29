@@ -6,6 +6,7 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 
 | Version | Build | Status | Milestone |
 | --- | --- | --- | --- |
+| 1.13.0 | 39 | Internal TestFlight | [1.13.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/18) |
 | 1.12.0 | 37 | Released | [1.12.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/17) |
 | 1.11.0 | 36 | Released | [1.11.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/15) |
 | 1.10.0 | 35 | Released | [1.10.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/14) |
@@ -21,6 +22,68 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 | 1.0.2 | 14 | Released | [1.0.2](https://github.com/bookorbit/bookorbit-ios-support/milestone/4) |
 | 1.0.1 | 13 | Released | [1.0.1](https://github.com/bookorbit/bookorbit-ios-support/milestone/3) |
 | 1.0 | 9 | Released | [1.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/2) |
+
+## 1.13.0
+
+Build **1.13.0 (39)** is available to internal TestFlight testers.
+
+### Premium
+
+- A redesigned Premium sheet shows every plan's price at a glance, a member card for the chosen plan, the features as cards drawn with your own book covers, and a Free and Premium comparison. iPad lays it out in two panes.
+- Reaching the free download limit shows which books hold the free places, and the book that was turned away downloads as soon as Premium is bought.
+- A locked Orbit Voice can be heard before buying, and on iPad a locked finish or app icon opens a short upgrade panel beside it.
+- After buying, a welcome page offers quick starts, and a free trial can set a reminder two days before it ends.
+- Server Reading Help, Story Guides and Photo Scans stay free. On Apple Intelligence devices, Ask the Book, Story Recap and chapter questions offer the server's free AI before Premium.
+
+### Reading and listening
+
+- Under Auto, a dark page can wear a night theme of its own.
+- CarPlay reads ebooks aloud with text to speech, and in-progress EPUBs can be started from the car.
+- On the closed iPhone Duo, ebook text runs the full width of the front screen.
+- A selection dragged to the side of the page turns the page, so a highlight can run on to the next page, and dragging a selection handle no longer ends the selection.
+- Read Along no longer skips a chapter at a chapter change, and a tap that stops a coasting page no longer jumps back.
+- The system volume indicator shows when the volume buttons change the volume in the reader.
+- Smart resume stays inside the current chapter, and the mini player's progress line stays inside the bar.
+
+- EPUB chapter markers are easier to see, the chapter countdown stays blank until the reader can calculate it, and streamed comics keep nearby pages ready for smoother page turns.
+
+### Apple Watch and downloads
+
+- Incoming audiobooks appear on the Watch Home and Library screens. Interrupted transfers can resume on supported servers, and transfer progress updates more reliably.
+- Turn the Digital Crown to adjust playback volume and double tap to play or pause on supported watches. Long chapter titles scroll within the player.
+- Downloads shows a storage breakdown, a Listening section, and clearer transfer progress. Remove reading and listening files independently, or cancel all arriving downloads.
+
+### Library and books
+
+- Book Details shows community ratings from metadata sites, with a switch in General to hide them.
+- Personal ratings in half stars. Requires server support.
+- Series tell volumes, chapters and issues apart, and the Series list can be filtered by library. Volumes and chapters require server support.
+- Smart scopes gain story arc and narrator rules on servers that support them.
+- Audiobooks can be shared from the book page, as a single file or a ZIP of their tracks.
+- Approvers can upload files to close a book request on servers that support it, and typing on the Book Requests page no longer lags.
+- Book details respects read-only libraries, and superusers can set the status of several books at once.
+
+### Other changes
+
+- App Attest requests stay signed and on time, reducing refused requests and server errors.
+- Changing the server address preserves the existing account and downloads. After a temporary outage, the app can return to the selected address.
+
+### Support issues
+
+- [#141](https://github.com/bookorbit/bookorbit-ios-support/issues/141) Repeated server errors.
+- [#153](https://github.com/bookorbit/bookorbit-ios-support/issues/153) Read Along skipping a chapter.
+- [#156](https://github.com/bookorbit/bookorbit-ios-support/issues/156) Stopping momentum scrolling jumps back.
+- [#159](https://github.com/bookorbit/bookorbit-ios-support/issues/159) Separate day and night themes.
+- [#162](https://github.com/bookorbit/bookorbit-ios-support/issues/162) Lag on the Book Requests page.
+- [#163](https://github.com/bookorbit/bookorbit-ios-support/issues/163) Sharing an audiobook.
+- [#164](https://github.com/bookorbit/bookorbit-ios-support/issues/164) Full-width text on the iPhone Duo front screen.
+- [#165](https://github.com/bookorbit/bookorbit-ios-support/issues/165) Volume indicator in the reader.
+- [#166](https://github.com/bookorbit/bookorbit-ios-support/issues/166) Highlighting across pages.
+- [#168](https://github.com/bookorbit/bookorbit-ios-support/issues/168) Community ratings on book details.
+- [#169](https://github.com/bookorbit/bookorbit-ios-support/issues/169) Expanding a highlight.
+- [#170](https://github.com/bookorbit/bookorbit-ios-support/issues/170) Mini player progress line.
+- [#172](https://github.com/bookorbit/bookorbit-ios-support/issues/172) Chapter countdown sometimes shows a percentage.
+- [#173](https://github.com/bookorbit/bookorbit-ios-support/issues/173) Chapter markers are hard to see.
 
 ## 1.12.0
 
