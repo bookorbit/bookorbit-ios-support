@@ -4,9 +4,9 @@ Report bugs, request features, and follow BookOrbit releases in the [issue track
 
 ## Current release
 
-[BookOrbit 1.12.0 (37)](https://github.com/bookorbit/bookorbit-ios-support/milestone/17) is available on the App Store.
+[BookOrbit 1.14.0 (40)](https://github.com/bookorbit/bookorbit-ios-support/milestone/19) is available on the App Store.
 
-This release adds Up Next and a sleep timer that can stop at a chosen chapter, shows time left at your playback speed with speeds up to 4x, adds genre and tag pages and linked editions, and lets Read Along use your choice of highlight colour.
+This release plays Orbit Voices at the speed you choose, continues a book from Home the way you last used it, and asks before the note editor discards unsaved changes.
 
 See [release notes and history](RELEASES.md) or [all release milestones](https://github.com/bookorbit/bookorbit-ios-support/milestones?state=all).
 

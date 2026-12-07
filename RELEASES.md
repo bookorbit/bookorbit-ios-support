@@ -1,12 +1,13 @@
 # BookOrbit iOS release history
 
-The current App Store version is **1.12.0 (37)**.
+The current App Store version is **1.14.0 (40)**.
 
 Historical notes were backfilled on October 9, 2026 from the original App Store listings. Original release dates are not recorded here because they could not be verified. GitHub backfill timestamps do not represent the original App Store release dates.
 
 | Version | Build | Status | Milestone |
 | --- | --- | --- | --- |
-| 1.13.0 | 39 | Internal TestFlight | [1.13.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/18) |
+| 1.14.0 | 40 | Released | [1.14.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/19) |
+| 1.13.0 | 39 | Released | [1.13.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/18) |
 | 1.12.0 | 37 | Released | [1.12.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/17) |
 | 1.11.0 | 36 | Released | [1.11.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/15) |
 | 1.10.0 | 35 | Released | [1.10.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/14) |
@@ -23,9 +24,24 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 | 1.0.1 | 13 | Released | [1.0.1](https://github.com/bookorbit/bookorbit-ios-support/milestone/3) |
 | 1.0 | 9 | Released | [1.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/2) |
 
+## 1.14.0
+
+Released on the App Store as **1.14.0 (40)**.
+
+### Fixed
+
+- Orbit Voices now play at the speed you choose. Speeds above 2x or below 0.5x used to play at 2x or 0.5x.
+- Continuing a book from Home picks up the way you last used it: reading, listening, or Read Along.
+- On the closed iPhone Duo, ebook text now runs right to the edge of the front screen.
+- The note editor asks before discarding unsaved changes, and on the open iPhone Duo it keeps Save above the keyboard.
+
+### Support issues
+
+- [#164](https://github.com/bookorbit/bookorbit-ios-support/issues/164) Full-width text on the iPhone Duo front screen.
+
 ## 1.13.0
 
-Build **1.13.0 (39)** is available to internal TestFlight testers.
+Released on the App Store as **1.13.0 (39)**.
 
 ### Premium
 
@@ -39,7 +55,7 @@ Build **1.13.0 (39)** is available to internal TestFlight testers.
 
 - Under Auto, a dark page can wear a night theme of its own.
 - CarPlay reads ebooks aloud with text to speech, and in-progress EPUBs can be started from the car.
-- On the closed iPhone Duo, ebook text runs the full width of the front screen.
+- Full-width ebook text on the closed iPhone Duo did not work on real devices in this version. 1.14.0 includes a new fix.
 - A selection dragged to the side of the page turns the page, so a highlight can run on to the next page, and dragging a selection handle no longer ends the selection.
 - Read Along no longer skips a chapter at a chapter change, and a tap that stops a coasting page no longer jumps back.
 - The system volume indicator shows when the volume buttons change the volume in the reader.
@@ -76,7 +92,6 @@ Build **1.13.0 (39)** is available to internal TestFlight testers.
 - [#159](https://github.com/bookorbit/bookorbit-ios-support/issues/159) Separate day and night themes.
 - [#162](https://github.com/bookorbit/bookorbit-ios-support/issues/162) Lag on the Book Requests page.
 - [#163](https://github.com/bookorbit/bookorbit-ios-support/issues/163) Sharing an audiobook.
-- [#164](https://github.com/bookorbit/bookorbit-ios-support/issues/164) Full-width text on the iPhone Duo front screen.
 - [#165](https://github.com/bookorbit/bookorbit-ios-support/issues/165) Volume indicator in the reader.
 - [#166](https://github.com/bookorbit/bookorbit-ios-support/issues/166) Highlighting across pages.
 - [#168](https://github.com/bookorbit/bookorbit-ios-support/issues/168) Community ratings on book details.
