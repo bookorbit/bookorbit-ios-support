@@ -6,6 +6,7 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 
 | Version | Build | Status | Milestone |
 | --- | --- | --- | --- |
+| 1.15.0 |  | Planned | [1.15.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/20) |
 | 1.14.0 | 40 | Released | [1.14.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/19) |
 | 1.13.0 | 39 | Released | [1.13.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/18) |
 | 1.12.0 | 37 | Released | [1.12.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/17) |
@@ -23,6 +24,12 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 | 1.0.2 | 14 | Released | [1.0.2](https://github.com/bookorbit/bookorbit-ios-support/milestone/4) |
 | 1.0.1 | 13 | Released | [1.0.1](https://github.com/bookorbit/bookorbit-ios-support/milestone/3) |
 | 1.0 | 9 | Released | [1.0](https://github.com/bookorbit/bookorbit-ios-support/milestone/2) |
+
+## 1.15.0
+
+### Planned
+
+- Open **Peek** from the Book Details actions menu to browse an ebook, PDF, or comic without moving the saved position or logging a reading session. [Support issue #167](https://github.com/bookorbit/bookorbit-ios-support/issues/167)
 
 ## 1.14.0
 
