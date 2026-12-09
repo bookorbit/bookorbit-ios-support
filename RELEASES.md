@@ -27,9 +27,14 @@ Historical notes were backfilled on October 9, 2026 from the original App Store 
 
 ## 1.15.0
 
+Build **42** is available in internal TestFlight.
+
 ### Planned
 
 - Open **Peek** from the Book Details actions menu to browse an ebook, PDF, or comic without moving the saved position or logging a reading session. [Support issue #167](https://github.com/bookorbit/bookorbit-ios-support/issues/167)
+
+- Series remembers the selected sort and order across visits and app launches. [Support issue #188](https://github.com/bookorbit/bookorbit-ios-support/issues/188)
+- Opening Control Center during a page swipe no longer leaves the page shifted. [Support issue #185](https://github.com/bookorbit/bookorbit-ios-support/issues/185)
 
 ## 1.14.0
 
